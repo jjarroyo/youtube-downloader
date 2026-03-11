@@ -1,0 +1,10 @@
+bin/
+sources.txt
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+yt-dlp.exe
+ffmpeg.exe
+Downloads/

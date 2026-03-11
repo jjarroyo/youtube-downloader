@@ -1,0 +1,275 @@
+/* Dark Cyberpunk Theme for YouTube Downloader */
+
+.root-pane {
+    -fx-background-color: #121212;
+    -fx-font-family: 'Segoe UI', 'Inter', sans-serif;
+}
+
+/* Typography */
+.header-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #e0e0e0;
+    -fx-effect: dropshadow(
+        three-pass-box,
+        rgba(0, 255, 255, 0.4),
+        10,
+        0,
+        0,
+        0
+    ); /* Neon Blue Glow */
+}
+
+.header-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-style: italic;
+    -fx-text-fill: #00e5ff; /* Cyan */
+}
+
+.status-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #a0a0a0;
+}
+
+/* Inputs */
+.url-field {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #333333;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+}
+
+.url-field:focused {
+    -fx-border-color: #00e5ff;
+    -fx-prompt-text-fill: #555555;
+}
+
+/* Buttons */
+.button {
+    -fx-padding: 8px 20px;
+    -fx-background-radius: 6px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+}
+
+.btn-primary {
+    -fx-background-color: #2196f3;
+    -fx-text-fill: white;
+}
+.btn-primary:hover {
+    -fx-background-color: #1976d2;
+}
+
+.btn-accent {
+    -fx-background-color: #ff1744; /* Neon Red/Pink */
+    -fx-text-fill: white;
+}
+.btn-accent:hover {
+    -fx-background-color: #d50000;
+}
+.btn-accent:disabled {
+    -fx-background-color: #555555;
+    -fx-text-fill: #888888;
+}
+
+/* Table */
+.data-table {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #333333;
+    -fx-control-inner-background: #1e1e1e;
+}
+
+.data-table .column-header-background {
+    -fx-background-color: #252525;
+}
+
+.data-table .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 35px;
+    -fx-border-width: 0 1 0 0;
+    -fx-border-color: #333333;
+}
+.data-table .column-header .label {
+    -fx-text-fill: #b0b0b0;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+.data-table .table-row-cell {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #e0e0e0;
+}
+
+.data-table .table-row-cell:odd {
+    -fx-background-color: #252525;
+}
+
+.data-table .table-row-cell:selected {
+    -fx-background-color: rgba(0, 229, 255, 0.2); /* Cyan highlight */
+}
+
+/* Progress Bar */
+.progress-bar-neon {
+    -fx-pref-height: 10px;
+    -fx-control-inner-background: #252525;
+    -fx-accent: #00e5ff;
+    -fx-background-radius: 5px;
+}
+
+.progress-bar-neon .track {
+    -fx-background-radius: 5px;
+    -fx-background-color: #252525;
+}
+
+.progress-bar-neon .bar {
+    -fx-background-radius: 5px;
+    -fx-background-color: #00e5ff;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 229, 255, 0.6), 5, 0, 0, 0);
+}
+
+.controls-pane {
+    -fx-background-color: #1e1e1e;
+    -fx-padding: 15px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #333333;
+    -fx-border-radius: 8px;
+}
+
+/* ScrollBars for Dark Mode */
+.scroll-bar {
+    -fx-background-color: #1a1a1a;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #4a4a4a;
+    -fx-background-radius: 4px;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #6a6a6a;
+}
+.scroll-bar .track {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: transparent;
+}
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: transparent;
+}
+
+/* Log Area Styling */
+.log-pane {
+    -fx-text-fill: #00e5ff;
+    -fx-font-weight: bold;
+}
+.log-pane > .title {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #333333;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+.log-area {
+    -fx-control-inner-background: #0d0d0d;
+    -fx-background-color: #333333, #0d0d0d; /* Border, then background */
+    -fx-background-insets: 0, 1;
+    -fx-font-family: 'Consolas', 'Courier New', monospace;
+    -fx-text-fill: #00ffcc;
+    -fx-font-size: 12px;
+    -fx-padding: 2px;
+}
+.log-area .viewport {
+    -fx-background-color: transparent;
+}
+.log-area .content {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.log-area:focused {
+    -fx-background-color: #00e5ff, #0d0d0d;
+    -fx-background-insets: 0, 1;
+}
+
+/* CheckBox Styling */
+.check-box .box {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #555555;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-pref-width: 18px;
+    -fx-pref-height: 18px;
+}
+.check-box:selected .box {
+    -fx-background-color: #00e5ff;
+    -fx-border-color: #00e5ff;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 229, 255, 0.6), 5, 0, 0, 0);
+}
+.check-box:selected .mark {
+    -fx-background-color: #121212;
+    -fx-shape: 'M0,4 L2,6 L6,0 L6,2 L2,8 L0,6 Z';
+}
+
+/* Format the Checkbox Column and other rules */
+.table-view .table-column {
+    -fx-alignment: center-left;
+}
+.table-view .table-column:first-child .table-cell {
+    -fx-alignment: center;
+}
+.table-view .table-column:last-child .table-cell {
+    -fx-alignment: center; /* Center the Action column */
+}
+.table-view .table-cell {
+    -fx-border-color: transparent; /* Remove white line between columns */
+    -fx-border-width: 0;
+}
+.table-view .corner,
+.table-view .filler,
+.table-view .column-header-background .filler {
+    -fx-background-color: #252525; /* Fix white square above scrollbar */
+}
+.table-view .show-hide-columns-button {
+    -fx-background-color: #252525;
+}
+
+/* ComboBox Dark Mode Styling */
+.combo-box {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #333333;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-text-fill: white;
+}
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+.combo-box .arrow {
+    -fx-background-color: #a0a0a0;
+}
+.combo-box:hover {
+    -fx-border-color: #00e5ff;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #1a1a1a;
+    -fx-border-color: #333333;
+    -fx-border-radius: 4px;
+}
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: #1a1a1a;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 8px;
+}
+.combo-box-popup .list-view .list-cell:hover,
+.combo-box-popup .list-view .list-cell:filled:selected {
+    -fx-background-color: #252525;
+    -fx-text-fill: #00e5ff;
+}
